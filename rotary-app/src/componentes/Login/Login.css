@@ -1,0 +1,233 @@
+/* ── Wrapper que centraliza o card na tela ── */
+.login-wrapper {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 40px 20px;
+}
+
+/* ── Card branco ── */
+.login-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  padding: 48px 40px 40px;
+  width: 100%;
+  max-width: 420px;
+  animation: fadeInUp 0.4s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Cabeçalho ── */
+.login-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.login-logo {
+  font-size: 3rem;
+  margin-bottom: 8px;
+}
+
+.login-titulo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e3c72;
+  margin-bottom: 6px;
+}
+
+.login-subtitulo {
+  font-size: 0.95rem;
+  color: #6c757d;
+}
+
+/* ── Formulário ── */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-instrucao {
+  font-size: 0.9rem;
+  color: #495057;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ── Campos ── */
+.login-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-campo label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #343a40;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  background: #f8f9fa;
+  color: #212529;
+  outline: none;
+}
+
+.login-input:focus {
+  border-color: #1e3c72;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(30, 60, 114, 0.12);
+}
+
+.login-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Campo senha com botão olho ── */
+.login-input-senha {
+  position: relative;
+}
+
+.login-input-senha .login-input {
+  padding-right: 48px;
+}
+
+.btn-mostrar-senha {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0;
+  line-height: 1;
+  color: #6c757d;
+  transition: color 0.2s;
+}
+
+.btn-mostrar-senha:hover {
+  color: #1e3c72;
+}
+
+/* ── Mensagens ── */
+.login-erro {
+  background: #fff5f5;
+  border: 1px solid #f5c6cb;
+  color: #842029;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.login-sucesso {
+  background: #f0fff4;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* ── Botão principal ── */
+.btn-login {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+  letter-spacing: 0.3px;
+}
+
+.btn-login:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-login:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-login:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ── Link "Esqueci / Voltar" ── */
+.btn-esqueci {
+  background: none;
+  border: none;
+  color: #2a5298;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-align: center;
+  padding: 4px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+
+.btn-esqueci:hover:not(:disabled) {
+  color: #1e3c72;
+}
+
+.btn-esqueci:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Responsivo ── */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 36px 24px 32px;
+  }
+
+  .login-titulo {
+    font-size: 1.5rem;
+  }
+}
+
+/* ── Dica de credenciais (remover em produção) ── */
+.login-dica {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  color: #5d4037;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* ── Mensagem de erro com quebra de linha ── */
+.login-erro {
+  white-space: pre-line;
+  text-align: left;
+}

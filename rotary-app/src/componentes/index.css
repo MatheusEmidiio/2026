@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: #f0f2f7;
+}
+
+/* Empurra o conteúdo para a direita da sidebar */
+#root {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-content {
+  margin-left: 210px;
+  flex: 1;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+/* Remove padding antigo do prototype-container */
+.prototype-container { padding: 0; }
